@@ -170,7 +170,7 @@ export const ProposalView: React.FC<ProposalViewProps> = ({ data, onBack }) => {
                         <div className="absolute bottom-0 left-0 bg-black/60 text-white px-4 py-2 text-xs font-bold uppercase">Commercial</div>
                     </div>
                     <div className="rounded-none overflow-hidden relative group">
-                        <img src="https://images.unsplash.com/photo-1545208942-e42b05792994?q=80&w=2574" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Industrial Solar" />
+                        <img src="https://images.unsplash.com/photo-1641959166358-6d08825fb88f?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Industrial Solar" />
                         <div className="absolute bottom-0 left-0 bg-black/60 text-white px-4 py-2 text-xs font-bold uppercase">Industrial</div>
                     </div>
                 </div>
