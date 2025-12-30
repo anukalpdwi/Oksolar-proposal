@@ -1,9 +1,13 @@
 import { GoogleGenAI, Type, Schema } from "@google/genai";
 import { ProposalData, UserInput } from "../types";
 
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+
 
 export const generateSolarProposal = async (input: UserInput): Promise<ProposalData> => {
+  if (!process.env.API_KEY) {
+    throw new Error("Gemini API Key is not set. Please add GEMINI_API_KEY to your environment variables.");
+  }
+  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
   const modelId = "gemini-3-flash-preview";
   
   const schema: Schema = {
